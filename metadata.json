@@ -1,0 +1,7 @@
+{
+  "name": "Paw to Papa",
+  "description": "A national-level web application to help users report, rescue, and adopt stray dogs across India. It provides location-based mapping of sightings and enables NGOs, feeders, and rescuers to coordinate via real-time data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
